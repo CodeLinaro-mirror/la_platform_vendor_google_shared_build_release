@@ -81,6 +81,10 @@ flags = [
     flag("RELEASE_APEX_CONTRIBUTIONS_UWB", ALL, None),
     flag("RELEASE_APEX_CONTRIBUTIONS_WIFI", ALL, None),
 
+    # Disable verify_overlaps check for mainline prebuilts.
+    # Used in non-aosp builds. Available in AP3A and above.
+    flag("RELEASE_DISABLE_VERIFY_OVERLAPS_CHECK", ALL, False),
+
     # Set ANGLE as the system default GLES driver
     flag("RELEASE_ENABLE_ANGLE_AS_DEFAULT_GLES_DRIVER_PIXEL", SYSTEM, None),
 
