@@ -1,0 +1,284 @@
+# Copyright 2023 Google LLC
+"""
+Build flag definitions
+"""
+
+load(
+    "//build/make/core/release_config.scl",
+    "ALL",  # buildifier: disable=load
+    "PRODUCT",  # buildifier: disable=load
+    "SYSTEM",  # buildifier: disable=load
+    "SYSTEM_EXT",  # buildifier: disable=load
+    "VENDOR",  # buildifier: disable=load
+    "flag",
+)
+
+# ################################################################################
+#
+#    IF AT ALL POSSIBLE, USE A DEVICE CONFIG FLAG.  See go/android-aconfig.
+#    THIS FILE IS ONLY FOR FLAGS THAT CAN'T BE IMPLEMENTED WITH ACONFIG.
+#    See go/build-system-flags
+#
+# ################################################################################
+
+# ################################################################################
+#
+#    Flags used by open source code (i.e. not vendor/) must be added to
+#    build/release/build_flags.scl instead of here.
+#
+# ################################################################################
+
+# Entries should be alphabetical by flag name to avoid merge conflicts in this frequently
+# edited file.
+flags = [
+    # Please add a comment describing what the flag does
+    # flag("RELEASE_FLAG_NAME", SYSTEM, "default"),
+
+    # Using this flag to control Android onboarding cosmic ray contract design.
+    # TODO(b/293279299): Design how G3 app can access the aconfig.
+    flag("RELEASE_ANDROID_ONBOARDING_COSMIC_RAY_CONTRACT_ENABLED", VENDOR, False),
+
+    # Using this flag to control Android onboarding cosmic ray node logging design.
+    # TODO(b/293279299): Design how G3 app can access the aconfig.
+    flag("RELEASE_ANDROID_ONBOARDING_COSMIC_RAY_NODE_LOGGING_ENABLED", VENDOR, False),
+
+    # Using this flag to control Android onboarding UI logging with GIL.
+    flag("RELEASE_ANDROID_ONBOARDING_UI_LOGGING_ENABLED", VENDOR, False),
+
+    # Using this flag to control the Android SetupWizard GIL logging enabling
+    flag("RELEASE_ANDROID_SETUP_WIZARD_GIL_LOGGING_ENABLED", VENDOR, False),
+
+    # The contributions made by apexes (source or prebuilts) to the rest of the build.
+    flag("RELEASE_APEX_CONTRIBUTIONS_ADBD", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_ADSERVICES", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_APPSEARCH", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_ART", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_BLUETOOTH", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_CAPTIVEPORTALLOGIN", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_CELLBROADCAST", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_CONFIGINFRASTRUCTURE", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_CONNECTIVITY", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_CONSCRYPT", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_CRASHRECOVERY", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_DEVICELOCK", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_DOCUMENTSUIGOOGLE", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_EXTSERVICES", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_HEALTHFITNESS", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_IPSEC", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_MEDIA", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_MEDIAPROVIDER", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_NETWORKSTACKGOOGLE", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_NEURALNETWORKS", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_ONDEVICEPERSONALIZATION", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_PERMISSION", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_REMOTEKEYPROVISIONING", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_RESOLV", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_SCHEDULING", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_SDKEXTENSIONS", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_STATSD", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_SWCODEC", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_TZDATA", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_UWB", ALL, None),
+    flag("RELEASE_APEX_CONTRIBUTIONS_WIFI", ALL, None),
+
+    # Set ANGLE as the system default GLES driver
+    flag("RELEASE_ENABLE_ANGLE_AS_DEFAULT_GLES_DRIVER_PIXEL", SYSTEM, None),
+
+    # Radio/radiocfg build flags
+    flag("RELEASE_GOOGLE_BARBET_RADIO_DIR", VENDOR, "."),
+    flag("RELEASE_GOOGLE_BARBET_RADIOCFG_DIR", VENDOR, "mbn"),
+    flag("RELEASE_GOOGLE_BLUEJAY_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_BLUEJAY_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_CHEETAH_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_CHEETAH_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_FELIX_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_FELIX_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_HUSKY_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_HUSKY_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_LYNX_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_LYNX_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_ORIOLE_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_ORIOLE_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_PANTHER_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_PANTHER_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_RAVEN_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_RAVEN_RADIOCFG_DIR", VENDOR, "modem_configs"),
+    flag("RELEASE_GOOGLE_SHIBA_RADIO_DIR", VENDOR, "misc_bins"),
+    flag("RELEASE_GOOGLE_SHIBA_RADIOCFG_DIR", VENDOR, "modem_configs"),
+
+    # Dauntless build flags
+    flag("RELEASE_GOOGLE_DAUNTLESS_DIR", VENDOR, None),
+
+    # Flag for the Google image processing artifacts (libs, binaries, etc.)
+    # Design doc: go/image-processing-acceleration
+    flag("RELEASE_INSTALL_GOOGLE_IMAGE_PROCESSING_ARTIFACTS", VENDOR, False),
+
+    # Control which version of the Android System Intelligence app is installed.
+    flag("RELEASE_PACKAGE_ANDROID_SYSTEM_INTELLIGENCE_PIXEL_2020", PRODUCT, "DevicePersonalizationPrebuiltPixel2020"),
+    flag("RELEASE_PACKAGE_ANDROID_SYSTEM_INTELLIGENCE_PIXEL_2021", PRODUCT, "DevicePersonalizationPrebuiltPixel2021"),
+    flag("RELEASE_PACKAGE_ANDROID_SYSTEM_INTELLIGENCE_PIXEL_2022", PRODUCT, "DevicePersonalizationPrebuiltPixel2022"),
+    flag("RELEASE_PACKAGE_ANDROID_SYSTEM_INTELLIGENCE_PIXEL_2023", PRODUCT, "DevicePersonalizationPrebuiltPixel2023"),
+    flag("RELEASE_PACKAGE_ANDROID_SYSTEM_INTELLIGENCE_PIXEL_TABLET_2023", PRODUCT, "DevicePersonalizationPrebuiltPixelTablet2023"),
+
+    # Control which version of the GmsCorePrebuilt app is installed.
+    flag("RELEASE_PACKAGE_GMS_CORE", PRODUCT, "y2023"),
+
+    # Control which variant of the GmsCorePrebuilt app is installed.
+    flag("RELEASE_PACKAGE_GMS_CORE_VARIANT", PRODUCT, "PrebuiltGmsCoreSc"),
+
+    # Control which version of the GoogleRestorePrebuilt app is installed.
+    flag("RELEASE_PACKAGE_GOOGLE_RESTORE", PRODUCT, None),
+
+    # Control which version of the DevicePolicyPrebuilt app is installed
+    flag("RELEASE_PACKAGE_ANDROID_DEVICE_POLICY", PRODUCT, "DevicePolicyPrebuilt"),
+
+    # GSF build flags
+    flag("RELEASE_PACKAGE_GSF_STRICT_LINEAGE", VENDOR, False),
+
+    # Control which version of the Live Transcribe app is installed.
+    flag("RELEASE_PACKAGE_LIVE_TRANSCRIBE", PRODUCT, "ScribePrebuilt"),
+
+    # Control Markup version installed
+    flag("RELEASE_PACKAGE_MARKUP", PRODUCT, "MarkupGoogle"),
+
+    # Build flags for Paris. See go/project-paris-site.
+    flag("RELEASE_PACKAGE_PARIS_APK_PHONE", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2020M_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2020_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2021M_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2021_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2022F_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2022_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2023F_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2023M_CONFIG_DIR", PRODUCT, None),
+    flag("RELEASE_PACKAGE_PARIS_PIXEL2023_CONFIG_DIR", PRODUCT, None),
+
+    # Control which version of the CalculatorGooglePrebuilt app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_CALCULATOR", PRODUCT, None),
+
+    # Control which version of the PixelClockPrebuilt app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_CLOCK", PRODUCT, None),
+
+    # Control which version of the DeviceConnectivityServicePrebuilt app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_DCSERVICE", SYSTEM_EXT, "DeviceConnectivityServicePrebuilt"),
+
+    # Control the preloaded version of Pixel Health application.
+    flag("RELEASE_PACKAGE_PIXEL_HEALTH", PRODUCT, None),
+
+    # Using this flag to control the presence of Pixel Impulse module in PersistentBackgroundServices.
+    flag("RELEASE_PACKAGE_PIXEL_IMPULSE_ENABLED", SYSTEM_EXT, None),
+
+    # Using this flag to control the presence of Pixel Pocket Detector module in PersistentBackgroundServices.
+    flag("RELEASE_PACKAGE_PIXEL_POCKET_DETECTOR_ENABLED", SYSTEM_EXT, None),
+
+    # Control which version of the RecorderPrebuilt app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_RECORDER", PRODUCT, None),
+
+    # Using this flag to control sfps enroll refine
+    flag("RELEASE_PACKAGE_PIXEL_SFPS_ENROLL_REFINEMENT", PRODUCT, None),
+
+    # Control which version of the DreamlinerPrebuilt(Pixel Stand) app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_STAND", PRODUCT, "DreamlinerPrebuilt"),
+
+    # Control which version of the DreamlinerDreamsPrebuilt app (Dreams for Pixel Stand) is installed.
+    flag("RELEASE_PACKAGE_PIXEL_STAND_DREAMS", PRODUCT, None),
+
+    # Using this flag to control the presence of PersistentBackgroundServices app.
+    flag("RELEASE_PACKAGE_PIXEL_SYSTEM_SERVICE", SYSTEM_EXT, None),
+
+    # Control which version of the TipsPrebuilt app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_TIPS", PRODUCT, None),
+
+    # Control the preloaded version of Pixel VPN application.
+    flag("RELEASE_PACKAGE_PIXEL_VPN", PRODUCT, None),
+
+    # Control which version of the WallpaperEmojiPrebuilt app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_WALLPAPER_EMOJI", PRODUCT, None),
+
+    # Control which version of the WeatherPixelPrebuilt app is installed.
+    flag("RELEASE_PACKAGE_PIXEL_WEATHER", PRODUCT, None),
+
+    # Control which version of the Private Compute Services app is installed.
+    flag("RELEASE_PACKAGE_PRIVATE_COMPUTE_SERVICES", PRODUCT, "DeviceIntelligenceNetworkPrebuilt"),
+
+    # Control which version of the Adaptive Connectivity Services (SCONE) app is installed.
+    flag("RELEASE_PACKAGE_SCONE_PHONE", PRODUCT, None),
+
+    # Widevine build flags
+    flag("RELEASE_PACKAGE_WIDEVINE", VENDOR, None),
+
+    # Using this flag to control the presence of Pixel Adaptive Haptics module
+    # in PersistentBackgroundServices for SYSTEM_EXT and preloaded_nanoapps
+    # for VENDOR.
+    flag("RELEASE_PIXEL_ADAPTIVE_HAPTICS_ENABLED", ALL, False),
+
+    # Using this flag to control AIDL Audio Hal on Pixel phone.
+    flag("RELEASE_PIXEL_AIDL_AUDIO_HAL", VENDOR, False),
+    flag("RELEASE_PIXEL_AIDL_AUDIO_HAL_ZUMA", VENDOR, False),
+
+    # Using this flag to control AIDL Battery Mitigation Hal on Pixel phone.
+    flag("RELEASE_PIXEL_AIDL_BATTERY_MITIGATION_HAL", VENDOR, False),
+
+    # Control of enabling DC-Service sepolicy.
+    flag("RELEASE_PIXEL_DC_SERVICE_SEPOLICY_ENABLED", VENDOR, False),
+
+    # Control which version of AOC is installed.
+    flag("RELEASE_GOOGLE_AOC_GS101_DIR", VENDOR, "."),
+    flag("RELEASE_GOOGLE_AOC_GS201_DIR", VENDOR, "."),
+    flag("RELEASE_GOOGLE_AOC_TANGORPRO_DIR", VENDOR, "."),
+    flag("RELEASE_GOOGLE_AOC_TANGOTRON_DIR", VENDOR, "."),
+    flag("RELEASE_GOOGLE_AOC_ZUMA_DIR", VENDOR, "."),
+
+    # Control which version of Kernel 6.1 is installed.
+    flag("RELEASE_GOOGLE_BLUEJAY_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_BLUEJAY_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_CHEETAH_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_CHEETAH_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_FELIX_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_FELIX_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_HUSKY_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_HUSKY_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_LYNX_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_LYNX_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_ORIOLE_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_ORIOLE_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_PANTHER_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_PANTHER_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_RAVEN_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_RAVEN_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_RIPCURRENT_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_RIPCURRENT_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_SHIBA_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_SHIBA_KERNEL_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_TANGORPRO_KERNEL_DIR", VENDOR, ""),
+    flag("RELEASE_GOOGLE_TANGORPRO_KERNEL_VERSION", VENDOR, ""),
+
+    # Control which version of prebuilt GAS apps are used to build a bundle.
+    # This flag is for differentiating the version of prebuilt APKs that are
+    # used to build a gms car bundle target per branch on go/ab.
+    # As the Android Build team no longer approves the policy to differentiate
+    # the prebuilt APK versions with TARGET_PRODUCT alone, needed to define the
+    # differentiation feature using the build flag.
+    flag("RELEASE_CAR_GMS_USE_PREBUILT_PROD_VERSION", VENDOR, False),
+
+    # Control which version of the PixelSetupWizardOverlayTangorpro app is installed.
+    flag("RELEASE_GOOGLE_PIXEL_SETUP_WIZARD_OVERLAY_TANGORPRO", PRODUCT, None),
+
+    # Control which version of the PixelSetupWizardOverlayFelix app is installed.
+    flag("RELEASE_GOOGLE_PIXEL_SETUP_WIZARD_OVERLAY_FELIX", PRODUCT, None),
+
+    # Control which version of GXP software stack is installed.
+    flag("RELEASE_GOOGLE_GS201_DSP_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_ZUMA_DSP_VERSION", VENDOR, ""),
+
+    # Control which version of EdgeTPU software stack is installed.
+    flag("RELEASE_GOOGLE_EDGETPU_GS101_RUNTIME_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_EDGETPU_GS101_FIRMWARE_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_EDGETPU_GS201_RUNTIME_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_EDGETPU_GS201_FIRMWARE_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_EDGETPU_ZUM_RUNTIME_VERSION", VENDOR, ""),
+    flag("RELEASE_GOOGLE_EDGETPU_ZUM_FIRMWARE_VERSION", VENDOR, ""),
+
+    # Using this flag to control the presence of Retail Demo Service in PersistentBackgroundServices.
+    flag("RELEASE_RETAIL_DEMO_SERVICE_ENABLED", SYSTEM_EXT, False),
+]
