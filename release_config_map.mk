@@ -16,12 +16,14 @@
 local_dir := $(dir $(lastword $(MAKEFILE_LIST)))
 
 # FLAG_DECLARATION_FILES gives the path(s) of flag declaration files that
-# should be included in the build.
-FLAG_DECLARATION_FILES := $(wildcard $(local_dir)build_flags*.scl)
+# should be included in the build.  This project has NONE.
+FLAG_DECLARATION_FILES :=
 
 # NEXT, aka AP3A
 $(call declare-release-config, next, $(local_dir)build_config/next.scl)
 $(call alias-release-config, ap3a, next)
+
+# TODO: Add trunk, trunk_food.
 
 # 24Q3 beta, aka AP31
 $(call declare-release-config, ap31, $(local_dir)build_config/ap31.scl, next)
