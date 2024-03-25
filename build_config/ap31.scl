@@ -21,7 +21,7 @@ values = [
     value("RELEASE_AVF_MICRODROID_KERNEL_VERSION", "android15_61"), #do we need this? [lubomir]
     value("RELEASE_DEPRECATE_VNDK", True), #do we need this? [lubomir]
     value("RELEASE_HIDDEN_API_EXPORTABLE_STUBS", True),
-    value("RELEASE_PLATFORM_SECURITY_PATCH", "2024-03-05"),
+    value("RELEASE_PLATFORM_SECURITY_PATCH", "2024-04-05"),
     value("RELEASE_PLATFORM_VERSION", "AP31"),
     # keep-sorted end
 ]
