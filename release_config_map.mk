@@ -23,7 +23,8 @@ FLAG_DECLARATION_FILES :=
 $(call declare-release-config, next, $(local_dir)build_config/next.scl)
 $(call alias-release-config, ap3a, next)
 
-# TODO: Add trunk, trunk_food.
+$(call declare-release-config, trunk, $(local_dir)build_config/trunk.scl)
+$(call declare-release-config, trunk_food, $(local_dir)build_config/trunk_food.scl, trunk)
 
 # 24Q3 beta, aka AP31
 $(call declare-release-config, ap31, $(local_dir)build_config/ap31.scl, next)
