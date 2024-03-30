@@ -93,7 +93,6 @@ aconfig_value_set {
       "aconfig-values-google_shared-next-com.android.libhardware.dynamic.sensors.flags-all",
       "aconfig-values-google_shared-next-android.security-all",
       "aconfig-values-google_shared-next-android.nfc-all",
-      "aconfig-values-google_shared-next-com.android.aconfig.test-all",
       "aconfig-values-google_shared-next-android.provider-all",
       "aconfig-values-google_shared-next-android.view.flags-all",
       "aconfig-values-google_shared-next-android.view.contentcapture.flags-all",
