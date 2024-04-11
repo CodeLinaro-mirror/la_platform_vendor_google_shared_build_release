@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.graphics.hwui.flags"
-  name: "clip_surfaceviews"
+  name: "limited_hdr"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
