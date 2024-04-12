@@ -128,7 +128,6 @@ aconfig_value_set {
       "aconfig-values-google_shared-trunk_food-com.android.permission.flags-all",
       "aconfig-values-google_shared-trunk_food-com.android.frameworks.sensorservice.flags-all",
       "aconfig-values-google_shared-trunk_food-android.credentials.flags-all",
-      "aconfig-values-google_shared-trunk_food-com.android.aconfig.test-all",
       "aconfig-values-google_shared-trunk_food-android.companion.virtual.flags-all",
       "aconfig-values-google_shared-trunk_food-com.android.media.audio-all",
       "aconfig-values-google_shared-trunk_food-android.hardware.flags-all",

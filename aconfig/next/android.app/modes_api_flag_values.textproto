@@ -1,6 +1,6 @@
 flag_value {
-  package: "android.webkit"
-  name: "update_service_v2"
+  package: "android.app"
+  name: "modes_api"
   state: ENABLED
   permission: READ_ONLY
 }

@@ -124,7 +124,6 @@ aconfig_value_set {
       "aconfig-values-google_shared-trunk_food-com.android.settings.factory_reset-all",
       "aconfig-values-google_shared-trunk_food-android.view.inputmethod-all",
       "aconfig-values-google_shared-trunk_food-com.android.systemui-all",
-      "aconfig-values-google_shared-trunk_food-com.android.aconfig.test-all",
       "aconfig-values-google_shared-trunk_food-android.adaptiveauth-all",
       "aconfig-values-google_shared-trunk_food-android.view.contentprotection.flags-all",
       "aconfig-values-google_shared-trunk_food-android.security.keystore2-all",
