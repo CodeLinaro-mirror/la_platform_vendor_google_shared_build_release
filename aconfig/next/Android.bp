@@ -148,6 +148,7 @@ aconfig_value_set {
       "aconfig-values-google_shared-next-com.android.media.playback.flags-all",
       "aconfig-values-google_shared-next-com.android.server.policy-all",
       "aconfig-values-google_shared-next-com.android.media.mainline.flags-all",
+      "aconfig-values-google_shared-next-com.android.systemui.car-all",
       "aconfig-values-google_shared-next-com.android.system.virtualmachine.flags-all"
     ]
 }
