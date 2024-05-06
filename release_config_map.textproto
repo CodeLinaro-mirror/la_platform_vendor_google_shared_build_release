@@ -1,5 +1,5 @@
-aliases:  {
-  name:  "next"
-  target:  "ap3a"
+aliases: {
+  name: "next"
+  target: "ap3a"
 }
-default_containers:  "vendor"
+default_containers: "vendor"
