@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.permission.flags"
-  name: "attribution_source_constructor"
-  state: ENABLED
-  permission: READ_WRITE
-}
