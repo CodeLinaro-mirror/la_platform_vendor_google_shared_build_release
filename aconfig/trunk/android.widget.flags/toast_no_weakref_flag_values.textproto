@@ -2,5 +2,5 @@ flag_value {
   package: "android.widget.flags"
   name: "toast_no_weakref"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
