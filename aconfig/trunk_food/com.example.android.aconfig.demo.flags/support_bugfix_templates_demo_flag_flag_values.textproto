@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.example.android.aconfig.demo.flags"
-  name: "support_bugfix_templates_demo_flag"
-  state: ENABLED
-  permission: READ_WRITE
-}
