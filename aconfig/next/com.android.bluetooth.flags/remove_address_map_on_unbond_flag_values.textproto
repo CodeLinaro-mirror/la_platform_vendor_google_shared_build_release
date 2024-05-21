@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "cleanup_le_only_device_type"
+  name: "remove_address_map_on_unbond"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
