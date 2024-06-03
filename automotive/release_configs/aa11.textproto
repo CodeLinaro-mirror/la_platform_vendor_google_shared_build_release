@@ -1,0 +1,3 @@
+name: "aa11"
+inherits: "ap3a"
+aconfig_value_sets: "aconfig_value_set-platform_vendor_google_shared_build_release_automotive-aa11"
