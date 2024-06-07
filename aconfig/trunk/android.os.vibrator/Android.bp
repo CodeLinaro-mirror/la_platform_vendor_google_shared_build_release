@@ -13,7 +13,7 @@
 // limitations under the License.
 
 aconfig_values {
-  name: "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.os.vibrator-all",
+  name: "aconfig-values-google_shared-trunk-android.os.vibrator-all",
   package: "android.os.vibrator",
   srcs: [
     "*_flag_values.textproto",

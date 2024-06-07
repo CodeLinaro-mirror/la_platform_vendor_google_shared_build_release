@@ -1,4 +1,4 @@
 name: "trunk_food"
 inherits: "trunk"
-aconfig_value_sets: "aconfig_value_set-platform_vendor_google_shared_build_release-trunk_food"
+aconfig_value_sets: "aconfig_value_set-google_shared-trunk_food"
 aconfig_flags_only: true
