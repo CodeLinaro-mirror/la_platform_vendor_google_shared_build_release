@@ -13,7 +13,7 @@
 // limitations under the License.
 
 aconfig_values {
-  name: "aconfig-values-google_shared-next-com.android.server.stats-all",
+  name: "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.server.stats-all",
   package: "com.android.server.stats",
   srcs: [
     "*_flag_values.textproto",

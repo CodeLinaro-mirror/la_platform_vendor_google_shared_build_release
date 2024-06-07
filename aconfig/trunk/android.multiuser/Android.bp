@@ -13,7 +13,7 @@
 // limitations under the License.
 
 aconfig_values {
-  name: "aconfig-values-google_shared-trunk-android.multiuser-all",
+  name: "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.multiuser-all",
   package: "android.multiuser",
   srcs: [
     "*_flag_values.textproto",
