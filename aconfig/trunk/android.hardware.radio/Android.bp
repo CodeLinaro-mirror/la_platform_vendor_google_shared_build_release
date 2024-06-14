@@ -13,7 +13,7 @@
 // limitations under the License.
 
 aconfig_values {
-  name: "aconfig-values-google_shared-trunk-android.hardware.radio-all",
+  name: "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.hardware.radio-all",
   package: "android.hardware.radio",
   srcs: [
     "*_flag_values.textproto",
