@@ -1,0 +1,4 @@
+name:  "RELEASE_ACONFIG_EXTRA_RELEASE_CONFIGS"
+value:  {
+  string_value:  "trunk trunk_food trunk_staging"
+}
