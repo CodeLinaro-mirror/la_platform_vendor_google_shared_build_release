@@ -1,0 +1,13 @@
+aliases: {
+  name: "automotive_next"
+  target: "aa11"
+}
+aliases: {
+  name: "automotive_trunk_food"
+  target: "trunk_food"
+}
+aliases: {
+  name: "automotive_trunk"
+  target: "trunk"
+}
+default_containers: "vendor"
