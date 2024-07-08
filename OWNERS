@@ -11,11 +11,4 @@
 #   - The build_config and aconfig directories will be managed
 #     directly by gantry.
 
-joeo@google.com # Temporary primary
-lamontjones@google.com # Temporary primary
-morrislin@google.com # Temporary primary
-
-jham@google.com # emergency backup #{LAST_RESORT_SUGGESTION}
-amithds@google.com # emergency backup #{LAST_RESORT_SUGGESTION}
-rassb@google.com # emergency backup #{LAST_RESORT_SUGGESTION}
-
+include platform/build/release:main:/OWNERS
