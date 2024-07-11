@@ -202,6 +202,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.managedprovisioning.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-android.os.vibrator-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.internal.telephony.flags-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.devicelock.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-android.media.tv.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.server.job-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-android.webkit-all",
