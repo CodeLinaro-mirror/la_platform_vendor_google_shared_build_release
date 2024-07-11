@@ -202,6 +202,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.managedprovisioning.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.os.vibrator-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.internal.telephony.flags-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.devicelock.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.media.tv.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.server.job-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.webkit-all",
