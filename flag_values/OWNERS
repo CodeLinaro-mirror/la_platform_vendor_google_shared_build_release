@@ -1,10 +1,8 @@
 include platform/build/release:main:/flag_values/OWNERS
 
-# Exclusive rule to advance ZVS1 qualified kernels into trunk.
-per-file trunk/RELEASE_KERNEL_ORIOLE_DIR.textproto=baligh@google.com # For Kernel promo into trunk from ZVS1
-per-file trunk/RELEASE_KERNEL_ORIOLE_DIR.textproto=wangjj@google.com # For Kernel promo into trunk from ZVS1
-per-file trunk/RELEASE_KERNEL_PANTHER_DIR.textproto=baligh@google.com # For Kernel promo into trunk from ZVS1
-per-file trunk/RELEASE_KERNEL_PANTHER_DIR.textproto=wangjj@google.com # For Kernel promo into trunk from ZVS1
-per-file trunk/RELEASE_KERNEL_SHIBA_DIR.textproto=baligh@google.com # For Kernel promo into trunk from ZVS1
-per-file trunk/RELEASE_KERNEL_SHIBA_DIR.textproto=wangjj@google.com # For Kernel promo into trunk from ZVS1
+per-file ?d??/*.textproto,trunk*/RELEASE_KERNEL_*.textproto=baligh@google.com # For Pixel NPI specific changes
+per-file ?d??/*.textproto,trunk*/RELEASE_KERNEL_*.textproto=hlingren@google.com # For Pixel NPI specific changes
+per-file ?d??/*.textproto,trunk*/RELEASE_KERNEL_*.textproto=nesthanwang@google.com # For Pixel NPI specific changes
 
+# Exclusive rule to advance ZVS1 qualified kernels into trunk.
+per-file trunk/RELEASE_KERNEL_*_DIR.textproto=wangjj@google.com # For Kernel promo into trunk from ZVS1
