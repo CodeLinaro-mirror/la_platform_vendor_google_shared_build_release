@@ -127,6 +127,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.graphics.pdf.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.healthfitness.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.deviceaswebcam.flags-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.server.updates-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.database.sqlite-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.service.chooser-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.car.carlauncher-all",
