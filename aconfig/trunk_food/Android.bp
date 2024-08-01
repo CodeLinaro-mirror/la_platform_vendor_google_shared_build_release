@@ -185,6 +185,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.view.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.systemui.car-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.media.audiopolicy-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.media.soundtrigger-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.security.keystore2-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.app.smartspace.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.media.audio-all",
