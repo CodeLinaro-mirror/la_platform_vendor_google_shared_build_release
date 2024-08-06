@@ -135,6 +135,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-next-android.app.job-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.egg.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.icu-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.settingslib.widget.selectorwithwidgetpreference.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.media.playback.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.internal.camera.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.systemui.aconfig-all",
