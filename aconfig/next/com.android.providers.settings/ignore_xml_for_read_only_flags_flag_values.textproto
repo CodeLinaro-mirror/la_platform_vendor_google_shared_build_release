@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.providers.settings"
-  name: "support_overrides"
+  name: "ignore_xml_for_read_only_flags"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
