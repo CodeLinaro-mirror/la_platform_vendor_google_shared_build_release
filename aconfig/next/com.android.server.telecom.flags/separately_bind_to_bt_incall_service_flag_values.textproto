@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.telecom.flags"
-  name: "use_refactored_audio_route_switching"
+  name: "separately_bind_to_bt_incall_service"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
