@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "notification_group_hun_removal_animation_fix"
+  name: "expand_heads_up_on_inline_reply"
   state: ENABLED
   permission: READ_WRITE
 }
