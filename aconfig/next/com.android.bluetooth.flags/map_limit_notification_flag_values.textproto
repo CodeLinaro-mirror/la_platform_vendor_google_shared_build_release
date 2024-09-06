@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "enable_sniff_offload"
+  name: "map_limit_notification"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
