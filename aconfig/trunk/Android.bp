@@ -65,6 +65,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.hardware.input-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.media.midi-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.service.appprediction.flags-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.graphics.libvulkan.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.car.settings-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.hardware.camera2-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.appwidget.flags-all",

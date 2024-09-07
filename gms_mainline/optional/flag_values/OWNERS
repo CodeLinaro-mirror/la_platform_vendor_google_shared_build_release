@@ -1,0 +1,8 @@
+include platform/build/release:main:/flag_values/OWNERS
+
+per-file ?d??/*.textproto,trunk*/RELEASE_KERNEL_*.textproto=baligh@google.com # For Pixel NPI specific changes
+per-file ?d??/*.textproto,trunk*/RELEASE_KERNEL_*.textproto=hlingren@google.com # For Pixel NPI specific changes
+per-file ?d??/*.textproto,trunk*/RELEASE_KERNEL_*.textproto=nesthanwang@google.com # For Pixel NPI specific changes
+
+# Exclusive rule to advance ZVS1 qualified kernels into trunk.
+per-file trunk/RELEASE_KERNEL_*_DIR.textproto=wangjj@google.com # For Kernel promo into trunk from ZVS1
