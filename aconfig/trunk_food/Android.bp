@@ -135,6 +135,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.app.job-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.egg.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.icu-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.settingslib.widget.selectorwithwidgetpreference.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.media.playback.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.internal.camera.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.systemui.aconfig-all",
