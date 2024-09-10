@@ -207,6 +207,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.content.res-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.app.usage-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.nfc.flags-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.sdk-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.provider-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.app-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.companion.virtual.flags-all",
