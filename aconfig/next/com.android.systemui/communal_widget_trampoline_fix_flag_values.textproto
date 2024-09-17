@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "status_bar_swipe_over_chip"
+  name: "communal_widget_trampoline_fix"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
