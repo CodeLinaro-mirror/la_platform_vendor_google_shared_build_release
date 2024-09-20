@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "broadcast_adapter_state_with_callback"
+  name: "a2dp_fix_codec_type_in_java"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
