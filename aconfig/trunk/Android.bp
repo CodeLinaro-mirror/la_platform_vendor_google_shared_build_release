@@ -105,6 +105,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.graphics.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.widget.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.server.net-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.aconfig.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.media.audioclient-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-android.net.vcn-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk-com.android.settingslib.widget.flags-all",
