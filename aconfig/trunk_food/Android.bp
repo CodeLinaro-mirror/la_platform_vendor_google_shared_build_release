@@ -59,6 +59,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.libcore-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.media.codec.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.nfc.nci.flags-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-android.provider.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.adservices.ondevicepersonalization.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-libgooglecamerahal.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-trunk_food-com.android.frameworks.sensorservice.flags-all",
