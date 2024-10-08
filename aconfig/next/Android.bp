@@ -39,6 +39,7 @@ aconfig_value_set {
         "aconfig-values-platform_vendor_google_shared_build_release-next-android.car.feature-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.server.usage-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-android.security.flag-all",
+        "aconfig-values-platform_vendor_google_shared_build_release-next-android.app.supervision.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.media.aaudio-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.server.feature.flags-all",
         "aconfig-values-platform_vendor_google_shared_build_release-next-com.android.internal.pm.pkg.component.flags-all",
