@@ -1,5 +1,0 @@
-aliases: {
-  name: "sdv_next"
-  target: "bs11"
-}
-default_containers: "vendor"
