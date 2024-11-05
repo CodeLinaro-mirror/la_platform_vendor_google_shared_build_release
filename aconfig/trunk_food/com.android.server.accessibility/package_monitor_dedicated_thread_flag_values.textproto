@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.accessibility"
-  name: "enable_magnification_follows_mouse"
+  name: "package_monitor_dedicated_thread"
   state: ENABLED
   permission: READ_WRITE
 }
