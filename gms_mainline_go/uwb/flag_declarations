@@ -1,0 +1,2 @@
+This project does not include flag declarations.
+Those belong in (the appropriate subdirectory) of build/release instead.
