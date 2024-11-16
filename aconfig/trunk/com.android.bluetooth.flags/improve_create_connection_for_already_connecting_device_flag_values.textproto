@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "gatt_callback_on_failure"
+  name: "improve_create_connection_for_already_connecting_device"
   state: ENABLED
   permission: READ_WRITE
 }

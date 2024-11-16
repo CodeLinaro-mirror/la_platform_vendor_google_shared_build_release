@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "clear_pairing_state_when_no_devrec"
+  name: "get_state_from_system_server"
   state: ENABLED
   permission: READ_WRITE
 }
