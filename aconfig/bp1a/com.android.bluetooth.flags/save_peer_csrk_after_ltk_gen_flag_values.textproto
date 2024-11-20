@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "leaudio_allow_leaudio_only_devices"
+  name: "save_peer_csrk_after_ltk_gen"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }

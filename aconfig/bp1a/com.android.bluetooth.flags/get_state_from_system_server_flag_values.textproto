@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "leaudio_allow_leaudio_only_devices"
+  name: "get_state_from_system_server"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
