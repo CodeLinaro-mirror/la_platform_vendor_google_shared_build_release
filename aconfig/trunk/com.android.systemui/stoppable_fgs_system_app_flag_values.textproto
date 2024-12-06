@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "secondary_user_widget_host"
+  name: "stoppable_fgs_system_app"
   state: ENABLED
   permission: READ_WRITE
 }
