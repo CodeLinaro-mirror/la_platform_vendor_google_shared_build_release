@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.graphics.surfaceflinger.flags"
-  name: "graphite_renderengine_preview_rollout"
+  name: "arr_setframerate_gte_enum"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
