@@ -1,5 +1,5 @@
 aliases: {
   name: "next"
-  target: "bp1a"
+  target: "bp2a"
 }
 default_containers: "vendor"
