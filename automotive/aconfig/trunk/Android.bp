@@ -14,7 +14,7 @@
 
 aconfig_value_set {
     name: "aconfig_value_set-platform_vendor_google_shared_build_release_automotive-trunk",
-    values: [
-        "aconfig-values-platform_vendor_google_shared_build_release_automotive-trunk-android.car.feature-all",
+    srcs: [
+        "*/Android.bp",
     ],
 }
