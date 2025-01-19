@@ -1,6 +1,6 @@
 flag_value {
   package: "android.app"
-  name: "customization_packs_apis"
+  name: "no_sbnholder"
   state: ENABLED
   permission: READ_WRITE
 }
