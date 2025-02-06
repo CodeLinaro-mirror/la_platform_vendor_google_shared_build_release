@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "show_app_handle_large_screens"
+  name: "clear_system_vibrator"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
