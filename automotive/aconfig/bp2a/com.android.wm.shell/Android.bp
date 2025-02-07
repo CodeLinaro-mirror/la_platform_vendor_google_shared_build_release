@@ -13,8 +13,8 @@
 // limitations under the License.
 
 aconfig_values {
-    name: "aconfig-values-platform_vendor_google_shared_build_release_automotive-ba1a-android.car.feature-all",
-    package: "android.car.feature",
+    name: "aconfig-values-platform_vendor_google_shared_build_release_automotive-bp2a-com.android.wm.shell-all",
+    package: "com.android.wm.shell",
     srcs: [
         "*_flag_values.textproto",
     ],
