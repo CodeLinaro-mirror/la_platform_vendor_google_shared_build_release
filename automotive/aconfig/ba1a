@@ -1,0 +1,4 @@
+The BA1A release of automotive is BP2A with additional automotive only flags.
+In order to catch integration errors with other Android form factors, as well
+as participate in the AOSP quarterly release, the flags are actually defined
+in the BP2A and then BA1A serves as the alias.
