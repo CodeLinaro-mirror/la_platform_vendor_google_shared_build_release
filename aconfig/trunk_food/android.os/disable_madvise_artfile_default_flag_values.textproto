@@ -1,6 +1,6 @@
 flag_value {
   package: "android.os"
-  name: "ordered_broadcast_multiple_permissions"
+  name: "disable_madvise_artfile_default"
   state: ENABLED
   permission: READ_WRITE
 }
