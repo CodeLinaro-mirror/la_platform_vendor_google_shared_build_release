@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "glanceable_hub_blurred_background"
+  name: "msdl_feedback"
   state: ENABLED
   permission: READ_WRITE
 }

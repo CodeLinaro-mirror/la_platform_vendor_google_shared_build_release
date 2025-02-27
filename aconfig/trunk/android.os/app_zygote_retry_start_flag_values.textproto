@@ -1,6 +1,6 @@
 flag_value {
   package: "android.os"
-  name: "ordered_broadcast_multiple_permissions"
+  name: "app_zygote_retry_start"
   state: ENABLED
   permission: READ_WRITE
 }
