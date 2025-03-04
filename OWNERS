@@ -12,3 +12,11 @@
 #     directly by gantry.
 
 include platform/build/release:main:/OWNERS
+
+# mainline specific release configs
+per-file aconfig/mainline_*/*/*=aseaton@google.com
+per-file aconfig/mainline_*/*=aseaton@google.com
+per-file release_configs/mainline_*.textproto=aseaton@google.com
+per-file aconfig/mainline_*/*/*=pedroql@google.com
+per-file aconfig/mainline_*/*=pedroql@google.com
+per-file release_configs/mainline_*.textproto=pedroql@google.com
