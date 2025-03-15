@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "light_reveal_migration"
+  name: "media_controls_a11y_colors"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
