@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "opp_check_content_uri_permissions"
+  name: "le_peripheral_enc_failure"
   state: ENABLED
   permission: READ_WRITE
 }

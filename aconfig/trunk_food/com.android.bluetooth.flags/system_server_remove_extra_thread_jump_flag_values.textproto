@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "opp_check_content_uri_permissions"
+  name: "system_server_remove_extra_thread_jump"
   state: ENABLED
   permission: READ_WRITE
 }
