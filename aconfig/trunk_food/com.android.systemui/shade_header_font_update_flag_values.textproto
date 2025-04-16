@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "low_light_clock_dream"
+  name: "shade_header_font_update"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }

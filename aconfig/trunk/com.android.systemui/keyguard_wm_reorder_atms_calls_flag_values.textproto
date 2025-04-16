@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "enable_view_capture_tracing"
+  name: "keyguard_wm_reorder_atms_calls"
   state: ENABLED
   permission: READ_WRITE
 }
