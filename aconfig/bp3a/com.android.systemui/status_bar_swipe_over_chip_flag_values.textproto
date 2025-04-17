@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "low_light_clock_dream"
+  name: "status_bar_swipe_over_chip"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
