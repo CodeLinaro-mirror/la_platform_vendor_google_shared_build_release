@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "exclude_task_from_recents"
+  name: "bal_cover_intent_sender"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }
