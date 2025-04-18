@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "force_show_system_bar_for_bubble"
+  name: "safe_release_snapshot_aggressively"
   state: ENABLED
   permission: READ_ONLY
 }

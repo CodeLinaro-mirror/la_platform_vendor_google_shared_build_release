@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "force_show_system_bar_for_bubble"
+  name: "support_widget_intents_on_connected_display"
   state: ENABLED
   permission: READ_ONLY
 }
