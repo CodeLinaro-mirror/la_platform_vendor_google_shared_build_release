@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "do_not_check_intersection_when_non_magnifiable_window_transitions"
+  name: "enable_dynamic_radius_computation_bugfix"
   state: ENABLED
   permission: READ_WRITE
 }
