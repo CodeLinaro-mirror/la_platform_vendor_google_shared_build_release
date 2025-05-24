@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "identity_to_pseudo_addr"
+  name: "remove_hop_from_le_adv_set_term"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }

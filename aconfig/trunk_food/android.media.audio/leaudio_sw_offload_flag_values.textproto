@@ -1,6 +1,6 @@
 flag_value {
   package: "android.media.audio"
-  name: "sco_managed_by_audio"
+  name: "leaudio_sw_offload"
   state: ENABLED
   permission: READ_WRITE
 }
