@@ -1,0 +1,4 @@
+name: "RELEASE_CONFIG_FORCE_READ_ONLY"
+value: {
+  bool_value: true
+}
