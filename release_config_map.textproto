@@ -2,4 +2,8 @@ aliases: {
   name: "next"
   target: "bp3a"
 }
+aliases: {
+  name: "canary"
+  target: "zp11"
+}
 default_containers: "vendor"
