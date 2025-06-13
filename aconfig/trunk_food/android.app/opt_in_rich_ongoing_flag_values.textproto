@@ -1,6 +1,6 @@
 flag_value {
   package: "android.app"
-  name: "update_recents_from_system"
+  name: "opt_in_rich_ongoing"
   state: ENABLED
   permission: READ_WRITE
 }
