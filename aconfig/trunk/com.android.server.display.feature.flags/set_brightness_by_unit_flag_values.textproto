@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.display.feature.flags"
-  name: "ensure_color_fade_when_turning_on"
+  name: "set_brightness_by_unit"
   state: ENABLED
   permission: READ_ONLY
 }
