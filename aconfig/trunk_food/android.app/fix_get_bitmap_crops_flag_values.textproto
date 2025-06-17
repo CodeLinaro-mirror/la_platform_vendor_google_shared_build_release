@@ -1,6 +1,6 @@
 flag_value {
   package: "android.app"
-  name: "update_recents_from_system"
+  name: "fix_get_bitmap_crops"
   state: ENABLED
   permission: READ_WRITE
 }
