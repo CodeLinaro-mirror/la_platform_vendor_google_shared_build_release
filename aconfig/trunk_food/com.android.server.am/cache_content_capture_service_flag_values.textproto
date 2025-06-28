@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.am"
-  name: "cpu_time_capability_based_freeze_policy"
+  name: "cache_content_capture_service"
   state: ENABLED
   permission: READ_WRITE
 }
