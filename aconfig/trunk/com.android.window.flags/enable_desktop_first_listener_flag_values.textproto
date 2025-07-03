@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "bal_cover_intent_sender"
+  name: "enable_desktop_first_listener"
   state: ENABLED
   permission: READ_WRITE
 }
