@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "redact_otp_sms_api"
+  state: DISABLED
+  permission: READ_ONLY
+}
