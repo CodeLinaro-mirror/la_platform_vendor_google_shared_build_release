@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "secure_lockdown"
+  state: DISABLED
+  permission: READ_ONLY
+}
