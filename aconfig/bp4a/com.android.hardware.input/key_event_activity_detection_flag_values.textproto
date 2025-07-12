@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.hardware.input"
   name: "key_event_activity_detection"
-  state: DISABLED
+  state: ENABLED
   permission: READ_ONLY
 }
