@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "qs_edit_mode_tabs"
+  name: "enable_suggested_device_ui"
   state: ENABLED
   permission: READ_WRITE
 }
