@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.biometrics"
+  name: "screen_off_unlock_udfps"
+  state: DISABLED
+  permission: READ_ONLY
+}
