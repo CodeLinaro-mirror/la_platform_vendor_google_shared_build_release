@@ -1,3 +1,3 @@
 name: "mainline_beta"
-inherits: "bp2a"
+inherits: "mainline_2025_09"
 aconfig_value_sets: "aconfig_value_set-platform_vendor_google_shared_build_release-mainline_beta"
