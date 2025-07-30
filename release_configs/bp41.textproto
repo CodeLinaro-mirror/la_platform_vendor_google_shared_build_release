@@ -1,3 +1,4 @@
 name: "bp41"
 inherits: "bp4a"
+inherits: "beta"
 aconfig_value_sets: "aconfig_value_set-platform_vendor_google_shared_build_release-bp41"
