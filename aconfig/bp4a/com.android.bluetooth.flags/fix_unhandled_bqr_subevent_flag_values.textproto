@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "hap_on_main_looper"
+  name: "fix_unhandled_bqr_subevent"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
