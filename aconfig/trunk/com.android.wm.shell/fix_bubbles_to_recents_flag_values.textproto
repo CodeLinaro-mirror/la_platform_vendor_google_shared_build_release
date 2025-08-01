@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.wm.shell"
-  name: "enable_pip_box_shadows"
+  name: "fix_bubbles_to_recents"
   state: ENABLED
   permission: READ_WRITE
 }
