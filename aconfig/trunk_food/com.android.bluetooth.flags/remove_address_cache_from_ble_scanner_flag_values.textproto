@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "hap_on_main_looper"
+  name: "remove_address_cache_from_ble_scanner"
   state: ENABLED
   permission: READ_WRITE
 }
