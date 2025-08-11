@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.telecom.flags"
-  name: "skip_pending_msg_if_communication_device_set"
+  name: "fix_session_tree_logging"
   state: ENABLED
   permission: READ_WRITE
 }
