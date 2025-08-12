@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "gatt_clear_cache_on_factory_reset"
+  name: "prevent_storage_access_without_gd_running"
   state: ENABLED
   permission: READ_WRITE
 }
