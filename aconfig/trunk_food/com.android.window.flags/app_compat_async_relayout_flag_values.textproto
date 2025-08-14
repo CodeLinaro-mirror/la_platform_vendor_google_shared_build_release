@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "bal_clear_allowlist_duration"
+  name: "app_compat_async_relayout"
   state: ENABLED
   permission: READ_WRITE
 }

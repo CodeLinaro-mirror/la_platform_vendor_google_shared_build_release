@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "bal_clear_allowlist_duration"
+  name: "enable_desktop_splitscreen_transition_bugfix"
   state: ENABLED
   permission: READ_WRITE
 }

@@ -1,6 +1,6 @@
 flag_value {
   package: "android.os"
-  name: "use_concurrent_message_queue_in_apps"
+  name: "adpf_25q2_metrics"
   state: ENABLED
   permission: READ_WRITE
 }
