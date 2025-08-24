@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "promote_notifications_automatically"
+  name: "media_frame_dimensions_fix"
   state: ENABLED
   permission: READ_WRITE
 }
