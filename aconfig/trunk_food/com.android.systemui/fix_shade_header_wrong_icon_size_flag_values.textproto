@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "promote_notifications_automatically"
+  name: "fix_shade_header_wrong_icon_size"
   state: ENABLED
   permission: READ_WRITE
 }
