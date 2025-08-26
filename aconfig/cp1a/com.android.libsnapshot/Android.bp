@@ -13,8 +13,8 @@
 // limitations under the License.
 
 aconfig_values {
-    name: "aconfig-values-platform_vendor_google_shared_build_release-bp41-com.android.appsearch.flags-all",
-    package: "com.android.appsearch.flags",
+    name: "aconfig-values-platform_vendor_google_shared_build_release-cp1a-com.android.libsnapshot-all",
+    package: "com.android.libsnapshot",
     srcs: [
         "*_flag_values.textproto",
     ],
