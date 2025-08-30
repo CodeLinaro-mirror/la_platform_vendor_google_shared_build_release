@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "kill_instead_of_exit"
+  name: "check_peer_hf_indicator"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
