@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "fix_leaking_visual_indicator"
+  state: DISABLED
+  permission: READ_ONLY
+}
