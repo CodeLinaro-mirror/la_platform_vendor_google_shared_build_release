@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "enable_non_default_display_split"
+  name: "enable_window_repositioning_api"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }
