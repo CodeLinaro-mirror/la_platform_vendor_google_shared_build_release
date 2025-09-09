@@ -6,4 +6,8 @@ aliases: {
   name: "canary"
   target: "zp11"
 }
+aliases: {
+  name: "mainline_art"
+  target: "bp4a"
+}
 default_containers: "vendor"
