@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "stop_le_scan_system_suspend"
+  name: "a2dp_reject_sho_request"
   state: ENABLED
   permission: READ_WRITE
 }

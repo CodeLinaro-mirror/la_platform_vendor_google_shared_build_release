@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "floss_separate_host_privacy_and_llprivacy"
+  name: "bqr_common_part_unified_length"
   state: ENABLED
   permission: READ_WRITE
 }
