@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "predictive_back_stop_keycode_back_forwarding"
+  name: "excluding_layer_from_task_snapshot"
   state: ENABLED
   permission: READ_WRITE
 }
