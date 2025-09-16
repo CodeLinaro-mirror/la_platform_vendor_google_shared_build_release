@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.libcore"
+  name: "openjdk_25_v1_apis"
+  state: DISABLED
+  permission: READ_ONLY
+}
