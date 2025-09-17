@@ -1,6 +1,6 @@
 flag_value {
   package: "android.service.dreams"
-  name: "allow_dream_with_charge_limit"
+  name: "dream_overlay_started_fix"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
