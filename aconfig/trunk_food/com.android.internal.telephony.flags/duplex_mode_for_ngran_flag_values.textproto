@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.internal.telephony.flags"
-  name: "enable_oem_log_sources_collection"
+  name: "duplex_mode_for_ngran"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }

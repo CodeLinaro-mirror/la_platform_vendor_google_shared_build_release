@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "thin_screen_recording_service"
+  name: "shortcut_helper_multi_display_support"
   state: ENABLED
   permission: READ_WRITE
 }
