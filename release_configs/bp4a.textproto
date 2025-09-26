@@ -1,4 +1,0 @@
-name: "bp4a"
-inherits: "mainline_2025_10"
-inherits: "bp3a"
-aconfig_value_sets: "aconfig_value_set-platform_vendor_google_shared_build_release-bp4a"
