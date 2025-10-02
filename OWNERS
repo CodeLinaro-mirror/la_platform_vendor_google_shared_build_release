@@ -20,3 +20,6 @@ per-file release_configs/mainline_*.textproto=aseaton@google.com
 per-file aconfig/mainline_*/*/*=pedroql@google.com
 per-file aconfig/mainline_*/*=pedroql@google.com
 per-file release_configs/mainline_*.textproto=pedroql@google.com
+
+# For flag move guard files.
+per-file aconfig/?p??,flag_values/?p??=jainne@google.com

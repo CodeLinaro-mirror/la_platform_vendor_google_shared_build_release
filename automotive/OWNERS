@@ -13,3 +13,4 @@
 
 include platform/build/release:main:/OWNERS
 include platform/build/release:main:/automotive/OWNERS
+include platform/vendor/google_shared/build/release:main:/OWNERS
