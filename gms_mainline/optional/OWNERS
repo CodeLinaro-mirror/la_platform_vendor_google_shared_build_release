@@ -12,3 +12,4 @@
 #     directly by gantry.
 
 include platform/build/release:main:/OWNERS
+include platform/vendor/google_shared/build/release:main:/OWNERS
