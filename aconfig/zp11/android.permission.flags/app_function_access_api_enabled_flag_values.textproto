@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "app_function_access_api_enabled"
+  state: DISABLED
+  permission: READ_ONLY
+}
