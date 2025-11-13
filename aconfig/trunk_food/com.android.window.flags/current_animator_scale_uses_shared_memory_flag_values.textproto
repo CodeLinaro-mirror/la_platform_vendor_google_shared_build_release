@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "bal_check_unpinned_activities"
+  name: "current_animator_scale_uses_shared_memory"
   state: ENABLED
   permission: READ_WRITE
 }
