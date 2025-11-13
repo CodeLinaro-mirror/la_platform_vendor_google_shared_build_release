@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "enable_interaction_dependent_tab_tearing_bounds"
+  name: "reduce_unnecessary_schedule_idle_msg"
   state: ENABLED
   permission: READ_ONLY
 }
