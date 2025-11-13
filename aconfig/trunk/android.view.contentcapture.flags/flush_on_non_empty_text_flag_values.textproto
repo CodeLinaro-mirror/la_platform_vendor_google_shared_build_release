@@ -1,6 +1,6 @@
 flag_value {
   package: "android.view.contentcapture.flags"
-  name: "new_heuristics_for_importance_enabled"
+  name: "flush_on_non_empty_text"
   state: ENABLED
   permission: READ_WRITE
 }
