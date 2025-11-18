@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.healthfitness.flags"
-  name: "expressive_theming_enabled"
+  name: "smoking_db"
   state: ENABLED
   permission: READ_ONLY
 }
