@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "skip_excess_name_discovery"
+  name: "replace_message_loop_thread_with_gd_handler"
   state: ENABLED
   permission: READ_WRITE
 }
