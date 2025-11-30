@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "skip_excess_name_discovery"
+  name: "btm_iso_improve_canceling_iso"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }

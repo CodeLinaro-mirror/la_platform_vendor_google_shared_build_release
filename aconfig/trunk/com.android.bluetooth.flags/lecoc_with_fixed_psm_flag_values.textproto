@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "skip_excess_name_discovery"
+  name: "lecoc_with_fixed_psm"
   state: ENABLED
   permission: READ_WRITE
 }

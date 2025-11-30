@@ -1,6 +1,6 @@
 flag_value {
   package: "android.os"
-  name: "binder_netlink_enabled"
+  name: "perfetto_sdk_tracing_enable_app_registration"
   state: ENABLED
   permission: READ_WRITE
 }

@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.wm.shell"
-  name: "bug_dont_remove_task_bubble"
+  name: "limit_persisted_launch_params_freeform"
   state: ENABLED
   permission: READ_WRITE
 }
