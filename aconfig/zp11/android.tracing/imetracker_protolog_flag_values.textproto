@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.tracing"
+  name: "imetracker_protolog"
+  state: DISABLED
+  permission: READ_ONLY
+}
