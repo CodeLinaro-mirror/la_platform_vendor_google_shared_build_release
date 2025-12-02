@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "enable_interaction_dependent_tab_tearing_bounds"
-  state: ENABLED
+  name: "current_animator_scale_uses_shared_memory"
+  state: DISABLED
   permission: READ_ONLY
 }
