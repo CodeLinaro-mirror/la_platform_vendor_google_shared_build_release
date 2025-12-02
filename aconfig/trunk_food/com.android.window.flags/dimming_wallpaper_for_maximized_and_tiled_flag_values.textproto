@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "close_split_task_instead_of_moving_to_back"
+  name: "dimming_wallpaper_for_maximized_and_tiled"
   state: ENABLED
   permission: READ_WRITE
 }
