@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "default_animator_single_transaction2"
+  name: "avoid_recreating_dim_surface_during_activity_transition"
   state: ENABLED
   permission: READ_WRITE
 }
