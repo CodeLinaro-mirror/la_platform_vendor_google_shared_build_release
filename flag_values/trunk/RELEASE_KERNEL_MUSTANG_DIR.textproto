@@ -1,4 +1,4 @@
 name: "RELEASE_KERNEL_MUSTANG_DIR"
 value {
-  string_value: "device/google/laguna-kernels/6.6/trunk-14511218/muzel"
+  string_value: "device/google/laguna-kernels/6.6/trunk-14548147/muzel"
 }
