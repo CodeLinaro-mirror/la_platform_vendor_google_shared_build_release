@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.wifi.flags"
-  name: "wep_disabled_in_apm"
+  name: "feed_more_data_to_external_scorer"
   state: ENABLED
   permission: READ_ONLY
 }
