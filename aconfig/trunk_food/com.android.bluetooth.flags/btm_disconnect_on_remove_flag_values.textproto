@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "increase_contact_image_resolution"
+  name: "btm_disconnect_on_remove"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }

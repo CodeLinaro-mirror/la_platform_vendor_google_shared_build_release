@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "increase_contact_image_resolution"
+  name: "btm_multi_client_support"
   state: ENABLED
   permission: READ_WRITE
 }
