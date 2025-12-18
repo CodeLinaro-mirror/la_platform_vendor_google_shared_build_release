@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "adm_centralize_active_device_handling"
+  name: "asha_retry_reconnect_when_in_set"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }
