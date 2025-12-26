@@ -8,6 +8,6 @@ aliases: {
 }
 aliases: {
   name: "mainline_art"
-  target: "bp4a"
+  target: "cp2a"
 }
 default_containers: "vendor"
