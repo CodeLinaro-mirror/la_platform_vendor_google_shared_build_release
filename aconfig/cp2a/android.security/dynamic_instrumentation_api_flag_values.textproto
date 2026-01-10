@@ -1,6 +1,6 @@
 flag_value {
   package: "android.security"
-  name: "asm_restrictions_v2"
-  state: DISABLED
+  name: "dynamic_instrumentation_api"
+  state: ENABLED
   permission: READ_ONLY
 }
