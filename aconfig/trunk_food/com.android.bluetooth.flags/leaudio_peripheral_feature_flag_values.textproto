@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "hidh_close_in_jni_thread"
+  name: "leaudio_peripheral_feature"
   state: ENABLED
   permission: READ_WRITE
 }

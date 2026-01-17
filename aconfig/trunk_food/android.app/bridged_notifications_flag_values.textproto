@@ -1,6 +1,6 @@
 flag_value {
   package: "android.app"
-  name: "nm_summarization_all"
+  name: "bridged_notifications"
   state: ENABLED
   permission: READ_WRITE
 }

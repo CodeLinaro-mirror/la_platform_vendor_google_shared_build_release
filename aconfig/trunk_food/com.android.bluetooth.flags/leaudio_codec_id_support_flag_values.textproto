@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "hidh_close_in_jni_thread"
+  name: "leaudio_codec_id_support"
   state: ENABLED
   permission: READ_WRITE
 }
