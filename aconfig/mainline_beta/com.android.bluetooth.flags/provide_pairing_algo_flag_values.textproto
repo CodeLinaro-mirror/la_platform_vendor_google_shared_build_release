@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "bluetooth_system_server_messenger"
+  name: "provide_pairing_algo"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }

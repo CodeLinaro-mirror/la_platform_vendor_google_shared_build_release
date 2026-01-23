@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.am"
-  name: "memory_limiter_enable"
+  name: "rollout_pixel_faceauth"
   state: ENABLED
   permission: READ_WRITE
 }

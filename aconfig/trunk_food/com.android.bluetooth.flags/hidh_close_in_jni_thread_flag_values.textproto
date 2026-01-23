@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "bluetooth_system_server_messenger"
+  name: "hidh_close_in_jni_thread"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }

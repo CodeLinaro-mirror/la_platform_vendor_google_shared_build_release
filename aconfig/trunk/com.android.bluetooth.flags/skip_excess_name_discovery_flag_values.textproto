@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "bluetooth_system_server_messenger"
+  name: "skip_excess_name_discovery"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }

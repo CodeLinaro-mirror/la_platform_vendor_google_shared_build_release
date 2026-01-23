@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "media_controls_in_compose"
+  name: "dialog_background_refresh"
   state: ENABLED
   permission: READ_WRITE
 }
