@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.app"
-  name: "notification_classification_ui"
-  state: DISABLED
-  permission: READ_ONLY
-}
