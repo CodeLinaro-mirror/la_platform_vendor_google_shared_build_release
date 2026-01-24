@@ -1,6 +1,6 @@
 aliases: {
   name: "next"
-  target: "cp1a"
+  target: "cp2a"
 }
 aliases: {
   name: "canary"
