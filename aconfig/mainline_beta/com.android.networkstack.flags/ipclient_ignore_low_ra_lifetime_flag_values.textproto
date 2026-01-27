@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.networkstack.flags"
+  name: "ipclient_ignore_low_ra_lifetime"
+  state: DISABLED
+  permission: READ_WRITE
+}
