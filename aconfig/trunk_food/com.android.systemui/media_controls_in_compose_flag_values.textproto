@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "disable_double_click_swap_on_bouncer"
+  name: "media_controls_in_compose"
   state: ENABLED
   permission: READ_WRITE
 }
