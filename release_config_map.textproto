@@ -10,4 +10,8 @@ aliases: {
   name: "mainline_art"
   target: "cp2a"
 }
+aliases: {
+  name: "mainline_shipped_convergence"
+  target: "bp4a"
+}
 default_containers: "vendor"
