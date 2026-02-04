@@ -1,6 +1,6 @@
 flag_value {
   package: "android.permission.flags"
-  name: "use_system_selection_toolbar_in_sysui"
+  name: "granular_health_permissions_phase_two_enabled"
   state: ENABLED
   permission: READ_WRITE
 }
