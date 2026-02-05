@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.codec"
+  name: "xhe_aac_encoder"
+  state: DISABLED
+  permission: READ_ONLY
+}
