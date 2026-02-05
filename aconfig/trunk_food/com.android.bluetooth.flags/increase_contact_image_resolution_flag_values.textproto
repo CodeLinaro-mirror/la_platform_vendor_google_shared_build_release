@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "fix_private_gatt_advertisement"
+  name: "increase_contact_image_resolution"
   state: ENABLED
   permission: READ_WRITE
 }
