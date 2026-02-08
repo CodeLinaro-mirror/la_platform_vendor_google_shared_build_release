@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.tethering.flags"
+  name: "collect_beta_metrics"
+  state: DISABLED
+  permission: READ_WRITE
+}
