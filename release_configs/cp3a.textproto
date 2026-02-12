@@ -1,3 +1,4 @@
 name: "cp3a"
 inherits: "cp2a"
+inherits: "cp30"
 aconfig_value_sets: "aconfig_value_set-platform_vendor_google_shared_build_release-cp3a"
