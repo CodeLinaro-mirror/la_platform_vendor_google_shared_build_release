@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "microphone_mute_gain_retain"
+  name: "hogp_host_mtu_exchange"
   state: ENABLED
   permission: READ_WRITE
 }
