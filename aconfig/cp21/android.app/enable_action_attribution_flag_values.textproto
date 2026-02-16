@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "enable_action_attribution"
+  state: DISABLED
+  permission: READ_ONLY
+}
