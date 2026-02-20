@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "ongoing_activity_chips_on_dream"
+  name: "floating_menu_on_headless_user"
   state: ENABLED
   permission: READ_WRITE
 }
