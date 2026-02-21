@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "microphone_mute_gain_retain"
+  name: "broadcast_uuids_from_main_looper"
   state: ENABLED
   permission: READ_WRITE
 }
