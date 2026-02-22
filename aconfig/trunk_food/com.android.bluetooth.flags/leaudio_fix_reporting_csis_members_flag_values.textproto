@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "microphone_mute_gain_retain"
+  name: "leaudio_fix_reporting_csis_members"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }
