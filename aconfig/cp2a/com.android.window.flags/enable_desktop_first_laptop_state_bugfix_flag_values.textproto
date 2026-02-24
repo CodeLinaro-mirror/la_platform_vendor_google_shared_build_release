@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "home_package_windowing_exemptions_bug_fix"
-  state: DISABLED
+  name: "enable_desktop_first_laptop_state_bugfix"
+  state: ENABLED
   permission: READ_ONLY
 }
