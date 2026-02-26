@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "allow_disable_activity_record_input_sink"
-  state: ENABLED
+  name: "enable_trampoline_task_affinity_bugfix"
+  state: DISABLED
   permission: READ_ONLY
 }
