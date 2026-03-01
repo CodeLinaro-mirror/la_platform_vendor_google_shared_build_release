@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "configure_work_duration"
+  state: DISABLED
+  permission: READ_ONLY
+}
