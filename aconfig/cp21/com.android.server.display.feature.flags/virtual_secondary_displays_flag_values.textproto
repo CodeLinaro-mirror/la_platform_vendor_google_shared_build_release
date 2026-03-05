@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "virtual_secondary_displays"
+  state: DISABLED
+  permission: READ_ONLY
+}
