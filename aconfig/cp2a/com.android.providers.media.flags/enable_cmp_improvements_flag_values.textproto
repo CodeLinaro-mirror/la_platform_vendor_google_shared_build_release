@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.providers.media.flags"
-  name: "enable_photopicker_offline_banners"
+  name: "enable_cmp_improvements"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
