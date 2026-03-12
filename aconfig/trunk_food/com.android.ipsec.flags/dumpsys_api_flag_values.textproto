@@ -2,5 +2,5 @@ flag_value {
   package: "com.android.ipsec.flags"
   name: "dumpsys_api"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }
