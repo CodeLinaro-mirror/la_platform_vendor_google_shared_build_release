@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "enable_is_task_move_allowed_on_display_api"
+  name: "fix_cross_activity_back_animation_in_bubbles"
   state: ENABLED
   permission: READ_WRITE
 }
