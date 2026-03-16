@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "a2dp_transport_mutex"
+  name: "release_pending_sco_after_role_switch"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
