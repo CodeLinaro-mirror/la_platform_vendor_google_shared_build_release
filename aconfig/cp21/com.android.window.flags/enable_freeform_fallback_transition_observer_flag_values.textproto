@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "defer_resume_end_before_ensure_activity_configuration_bugfix"
+  name: "enable_freeform_fallback_transition_observer"
   state: DISABLED
   permission: READ_ONLY
 }

@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.networkstack.flags"
-  name: "apf_handle_mdns_reply_filter"
+  name: "network_monitor_redact_venue_info_url"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
