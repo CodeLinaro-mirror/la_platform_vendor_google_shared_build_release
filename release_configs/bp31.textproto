@@ -2,3 +2,4 @@ name: "bp31"
 inherits: "bp3a"
 inherits: "beta"
 aconfig_value_sets: "aconfig_value_set-platform_vendor_google_shared_build_release-bp31"
+disallow_lunch_use: true
