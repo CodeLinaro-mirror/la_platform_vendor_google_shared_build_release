@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.display.feature.flags"
-  name: "enable_max_brightness_cap_override_plugin_type"
+  name: "auto_brightness_mode_charging"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }
