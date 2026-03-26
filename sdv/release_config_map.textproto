@@ -2,4 +2,15 @@ aliases: {
   name: "sdv_trunk"
   target: "trunk"
 }
+
+aliases: {
+  name: "sdv_next"
+  target: "cp2a"
+}
+
+aliases: {
+  name: "cs2a"
+  target: "cp2a"
+}
+
 default_containers: "system"
