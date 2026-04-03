@@ -1,6 +1,10 @@
 aliases: {
   name: "next"
-  target: "cp2a"
+  target: "cp3a"
+}
+aliases: {
+  name: "next_food"
+  target: "cp3a_food"
 }
 aliases: {
   name: "canary"
