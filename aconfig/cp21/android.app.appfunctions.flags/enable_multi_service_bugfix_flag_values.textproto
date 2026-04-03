@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.appfunctions.flags"
+  name: "enable_multi_service_bugfix"
+  state: DISABLED
+  permission: READ_ONLY
+}

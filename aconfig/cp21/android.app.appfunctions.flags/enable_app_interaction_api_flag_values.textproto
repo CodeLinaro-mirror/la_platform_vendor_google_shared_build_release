@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.app.appfunctions.flags"
-  name: "enable_app_interaction_api"
-  state: DISABLED
-  permission: READ_ONLY
-}
