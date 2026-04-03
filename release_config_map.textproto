@@ -1,10 +1,10 @@
 aliases: {
   name: "next"
-  target: "cp2a"
+  target: "cp3a"
 }
 aliases: {
   name: "next_food"
-  target: "cp2a" # TODO: b/494647293 - Update to CP3A_food once CP3A is "next".
+  target: "cp3a_food"
 }
 aliases: {
   name: "canary"
